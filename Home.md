@@ -3,7 +3,7 @@ Welcome to the Portswigger-Notes wiki!
 Lab 1 
 
 Simple SQL injection - 
-just append URL wuith below after selecting any category
+just append URL with below after selecting any category
 '+OR+1=1--
 
 Lab 2
